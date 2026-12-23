@@ -17,3 +17,7 @@ This repository contains the E-Learning Platform project package (`elearning-pla
 ## Credit
 
 Created by **Abdalmahmoud** ([@abdalmahmoud-adil-alnoor](https://github.com/abdalmahmoud-adil-alnoor)).
+
+## Portfolio
+
+Project page: [E Learning Platform by Abdalmahmoud Adil Alnoor Suliman](https://abdalmahmoud-adil.pages.dev/en/projects/elearning-platform/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/elearning-platform/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)
